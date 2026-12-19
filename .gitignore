@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+temp_rain/
+*.geojson
+*.png
+*.pdf
+*.tif
